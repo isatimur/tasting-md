@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiet Hour at the Teahouse</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poiret+One&amp;family=Josefin+Sans:wght@300;400;600&amp;display=swap">
+<style>
+@page{size:215.9mm 279.4mm;margin:0}
+:root{--page-w:215.9mm;--page-h:279.4mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d8d2c6;min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:28px;padding:32px 16px}
+.sheet{position:relative;flex:none;width:var(--w);height:calc(var(--h) - .4mm);overflow:hidden;display:flex;flex-direction:column;
+  font-size:calc(var(--k) * var(--scale, 1) * 10pt);box-shadow:0 1px 2px rgba(0,0,0,.1),0 16px 40px rgba(0,0,0,.18);overflow-wrap:anywhere}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+body.previews{flex-direction:row;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:40px}
+@media print{
+  html,body{width:var(--page-w)}
+  body{background:none;padding:0;display:block;min-height:0}
+  .sheet{box-shadow:none;break-after:page;break-inside:avoid}
+  .sheet:last-child{break-after:auto}
+}
+.theme-brasserie{--paper:#f6f0e0;--ink:#13281f;--head:#13281f;--accent:#b3913f;--rule:#d9ccab;--rule2:#8e8a6b;--mat:rgba(179,145,63,.07);--hf:"Poiret One","Josefin Sans","Avenir Next",Futura,"Noto Naskh Arabic","Noto Sans JP",sans-serif;--bf:"Josefin Sans","Avenir Next",Futura,"Noto Naskh Arabic","Noto Sans JP",sans-serif;--nf:"Poiret One","Josefin Sans",sans-serif;--hw:400}
+.theme-brasserie{background:var(--paper);color:var(--ink);font-family:var(--bf);padding:calc(var(--k)*13mm) calc(var(--k)*14mm) calc(var(--k)*9mm);line-height:1.3}
+.theme-brasserie .s-top{flex:none;display:flex;justify-content:space-between;align-items:flex-end;gap:1em;padding-bottom:.55em;border-bottom:.3mm solid var(--accent)}
+.theme-brasserie .s-brand{font-family:var(--hf);font-size:2.2em;line-height:1;color:var(--head)}
+.theme-brasserie .s-doc{font-size:.95em;text-align:end;color:var(--head)}
+.theme-brasserie .s-title-row{flex:none;display:flex;justify-content:space-between;align-items:flex-end;gap:1.2em;margin:1em 0 .5em}
+.theme-brasserie .s-titles{min-width:0}
+.theme-brasserie .s-title{font-family:var(--hf);font-size:1.7em;line-height:1.05;font-weight:var(--hw,500);color:var(--head)}
+.theme-brasserie .s-event{font-size:.85em;opacity:.8;margin-top:.25em}
+.theme-brasserie .s-name{flex:0 0 42%;display:flex;align-items:flex-end;gap:.6em}
+.theme-brasserie .s-name i{flex:1;border-bottom:.25mm solid var(--ink);height:1.2em}
+.theme-brasserie .s-intro{flex:0 1 46%;font-size:.8em;opacity:.8;text-align:end}
+.theme-brasserie .lbl{font-size:.68em;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+.theme-brasserie .s-body{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;overflow:hidden}
+.theme-brasserie .rows{list-style:none;flex:1 1 auto;min-height:0;display:flex;flex-direction:column}
+.theme-brasserie .row{flex:1 1 0;min-height:4.6em;max-height:24em;display:grid;grid-template-columns:2.7em minmax(0,1fr) minmax(0,1.4fr);column-gap:1.1em;padding:.7em 0;border-top:.2mm solid var(--rule)}
+.theme-brasserie .row:first-child{border-top:0}
+.theme-brasserie .num{font-family:var(--nf);font-size:2.3em;line-height:.95;color:var(--head)}
+.theme-brasserie .mid{display:flex;flex-direction:column;justify-content:space-between;gap:.5em;min-width:0}
+.theme-brasserie .who b{display:block;font-size:1.02em;font-weight:600;line-height:1.15}
+.theme-brasserie .who .sub{display:block;font-size:.8em;opacity:.75;margin-top:.15em}
+.theme-brasserie .who + .score{margin-top:auto}
+.theme-brasserie .boxes{display:flex;flex-wrap:wrap;gap:.3em .35em;margin-top:.3em}
+.theme-brasserie .box{display:inline-flex;flex-direction:column;align-items:center;gap:.15em;font-size:.65em}
+.theme-brasserie .box i{display:block;width:2em;height:2em;border:.25mm solid var(--ink)}
+.theme-brasserie .box u{text-decoration:none;opacity:.6;font-size:.9em}
+.theme-brasserie .big-score{display:flex;align-items:flex-end;gap:.4em;margin-top:.3em}
+.theme-brasserie .big-score i{display:block;width:5.2em;height:2.5em;border:.3mm solid var(--ink)}
+.theme-brasserie .big-score u{text-decoration:none;font-size:1.05em;opacity:.8}
+.theme-brasserie .notes{display:flex;flex-direction:column;min-width:0}
+.theme-brasserie .nl{flex:1;display:block;min-height:1.2em;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent calc(2.2em - .32mm),var(--rule2) calc(2.2em - .32mm),var(--rule2) 2.2em);background-position:0 .3em;background-clip:content-box}
+.theme-brasserie .words{flex:none;display:flex;flex-wrap:wrap;align-items:center;gap:.35em .5em;padding-top:.8em;border-top:.2mm solid var(--rule);font-size:.8em}
+.theme-brasserie .words .lbl{margin-inline-end:.4em}
+.theme-brasserie .words span:not(.lbl){border:.2mm solid var(--rule2);padding:.08em .65em;border-radius:1em}
+.theme-brasserie .s-foot{flex:none;display:flex;justify-content:space-between;gap:1.5em;margin-top:.9em;padding-top:.5em;border-top:.2mm solid var(--rule);font-size:.7em;opacity:.85}
+.theme-brasserie .s-meta{white-space:nowrap}
+.theme-brasserie .tbl{width:100%;border-collapse:collapse;font-size:.88em}
+.theme-brasserie .tbl th{font-size:.72em;letter-spacing:.1em;text-transform:uppercase;text-align:start;font-weight:600;padding:.4em .5em;border-bottom:.35mm solid var(--accent)}
+.theme-brasserie .tbl td{padding:.55em .5em;border-bottom:.2mm solid var(--rule);vertical-align:top}
+.theme-brasserie .tbl .c-n{width:2.4em;font-family:var(--nf);font-size:1.15em;color:var(--head)}
+.theme-brasserie .tbl .fl-h th{padding-top:1.1em;font-size:.8em;color:var(--head);border-bottom:.2mm solid var(--rule2)}
+.theme-brasserie .tbl .c-notes{opacity:.85}
+.theme-brasserie .res{table-layout:fixed;font-size:.84em}
+.theme-brasserie .res .c-n{width:2.2em}
+.theme-brasserie .res .c-name{width:12em}
+.theme-brasserie .res .c-t,.theme-brasserie .res .c-a,.theme-brasserie .res .c-r{width:4.6em;text-align:center;white-space:nowrap}
+.theme-brasserie .res td{height:3.1em;padding:.2em .3em;border:.2mm solid var(--rule2)}
+.theme-brasserie .res th{border:.2mm solid var(--rule2);border-bottom:.35mm solid var(--accent)}
+.theme-brasserie .res .c-g{height:6.5em;vertical-align:bottom;padding:.3em 0}
+.theme-brasserie .res .c-g span{display:block;writing-mode:vertical-rl;transform:rotate(180deg);margin:0 auto;max-height:6em;overflow:hidden;font-size:1.1em;letter-spacing:0;text-transform:none;font-weight:500}
+.theme-brasserie .res .c-s,.theme-brasserie .res .c-t,.theme-brasserie .res .c-a,.theme-brasserie .res .c-r{text-align:center;font-variant-numeric:tabular-nums}
+.theme-brasserie .res .c-a{font-weight:700;color:var(--head)}
+.theme-brasserie .res .gt td{font-weight:600;border-top:.35mm solid var(--accent)}
+.theme-brasserie .mats{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;gap:1.1em}
+.theme-brasserie .mat{flex:0 1 19em;min-height:0;display:flex;flex-direction:column;padding:.8em 1.2em .6em;border:.25mm dashed var(--rule2);background:var(--mat)}
+.theme-brasserie .mat header{flex:none;display:flex;justify-content:space-between;gap:1em;font-size:.85em;padding-bottom:.4em;border-bottom:.3mm solid var(--accent)}
+.theme-brasserie .mat-kind{font-family:var(--hf);color:var(--head);font-size:1.1em}
+.theme-brasserie .mat-flight{text-align:end;opacity:.85}
+.theme-brasserie .circles{flex:1 1 auto;min-height:0;display:flex;align-items:center;justify-content:space-evenly;gap:.4em}
+.theme-brasserie .cw{flex:0 1 auto;width:min(calc(100% / var(--n) - .5em),11em);display:flex;flex-direction:column;align-items:center;gap:.35em;min-width:0}
+.theme-brasserie .circle{display:block;position:relative;width:100%;aspect-ratio:1;border:.3mm solid var(--head);border-radius:50%}
+.theme-brasserie .circle b{position:absolute;inset-inline-start:50%;top:.35em;transform:translateX(-50%);font-family:var(--nf);font-size:1.3em;font-weight:500;color:var(--head);opacity:.55}
+.theme-brasserie .cw em{font-size:.7em;font-style:normal;text-align:center;line-height:1.15;opacity:.85}
+
+.theme-brasserie{border:calc(var(--k)*1.4mm) solid var(--paper);outline:.35mm solid var(--accent);outline-offset:calc(var(--k)*-4.4mm)}
+.theme-brasserie .s-top{flex-direction:column;align-items:center;gap:.5em;text-align:center;border-bottom:.3mm solid var(--accent);padding-bottom:.9em}
+.theme-brasserie .s-brand{font-size:2.5em;text-transform:uppercase;letter-spacing:.22em;padding-inline-start:.22em}
+.theme-brasserie .s-doc{font-size:.75em;letter-spacing:.3em;text-transform:uppercase;text-align:center;font-weight:600}
+.theme-brasserie .s-title-row{margin-top:1.2em}
+.theme-brasserie .s-title{font-size:1.9em;text-transform:uppercase;letter-spacing:.12em}
+.theme-brasserie .s-event{letter-spacing:.14em;text-transform:uppercase;font-size:.7em;font-weight:600}
+.theme-brasserie .num{font-size:2.5em;font-weight:400}
+.theme-brasserie .row{border-top:.2mm solid var(--accent)}
+.theme-brasserie .lbl{font-weight:600;letter-spacing:.22em;font-size:.6em}
+.theme-brasserie .box i{border-width:.3mm;transform:rotate(45deg) scale(.78);margin:.15em .05em}
+.theme-brasserie .box u{font-size:.85em;margin-top:.1em}
+.theme-brasserie .words span:not(.lbl){border-radius:0;border-color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-size:.88em}
+.theme-brasserie .tbl th{font-weight:600;letter-spacing:.2em}
+.theme-brasserie .circle{box-shadow:inset 0 0 0 .9mm var(--paper),inset 0 0 0 1.1mm var(--accent)}
+.theme-brasserie .mat{border-style:solid;border-color:var(--accent);border-width:.3mm}
+.theme-brasserie .mat-kind{letter-spacing:.14em;text-transform:uppercase;font-size:1em}
+</style>
+</head>
+<body>
+<article class="sheet sheet-guest theme-brasserie" style="--w:215.9mm;--h:279.4mm;--k:1.0281">
+<header class="s-top"><p class="s-brand" dir="auto">Tea tasting</p><p class="s-doc">Tasting sheet · Flight 1 of 2</p></header>
+<div class="s-title-row"><div class="s-titles"><h1 class="s-title" dir="auto">Green and white</h1><p class="s-event" dir="auto">Quiet Hour at the Teahouse · hosted by Wen Halloran</p></div><p class="s-name"><span class="lbl">Taster</span><i></i></p></div>
+<div class="s-body"><ol class="rows"><li class="row"><span class="num">1</span><div class="mid"><p class="who"><b dir="auto">Silver Needle</b><span class="sub" dir="auto">Example Tea Garden · Fujian, China</span></p><div class="score"><span class="lbl">Score, 1 to 10</span><div class="boxes"><span class="box"><i></i><u>1</u></span><span class="box"><i></i><u>2</u></span><span class="box"><i></i><u>3</u></span><span class="box"><i></i><u>4</u></span><span class="box"><i></i><u>5</u></span><span class="box"><i></i><u>6</u></span><span class="box"><i></i><u>7</u></span><span class="box"><i></i><u>8</u></span><span class="box"><i></i><u>9</u></span><span class="box"><i></i><u>10</u></span></div></div></div><div class="notes"><span class="lbl">Notes</span><i class="nl"></i></div></li>
+<li class="row"><span class="num">2</span><div class="mid"><p class="who"><b dir="auto">Dragon Well</b><span class="sub" dir="auto">Example Tea Estate · Zhejiang, China</span></p><div class="score"><span class="lbl">Score, 1 to 10</span><div class="boxes"><span class="box"><i></i><u>1</u></span><span class="box"><i></i><u>2</u></span><span class="box"><i></i><u>3</u></span><span class="box"><i></i><u>4</u></span><span class="box"><i></i><u>5</u></span><span class="box"><i></i><u>6</u></span><span class="box"><i></i><u>7</u></span><span class="box"><i></i><u>8</u></span><span class="box"><i></i><u>9</u></span><span class="box"><i></i><u>10</u></span></div></div></div><div class="notes"><span class="lbl">Notes</span><i class="nl"></i></div></li>
+<li class="row"><span class="num">3</span><div class="mid"><p class="who"><b dir="auto">Sencha Morning</b><span class="sub" dir="auto">Example Farm Co-op · Shizuoka, Japan</span></p><div class="score"><span class="lbl">Score, 1 to 10</span><div class="boxes"><span class="box"><i></i><u>1</u></span><span class="box"><i></i><u>2</u></span><span class="box"><i></i><u>3</u></span><span class="box"><i></i><u>4</u></span><span class="box"><i></i><u>5</u></span><span class="box"><i></i><u>6</u></span><span class="box"><i></i><u>7</u></span><span class="box"><i></i><u>8</u></span><span class="box"><i></i><u>9</u></span><span class="box"><i></i><u>10</u></span></div></div></div><div class="notes"><span class="lbl">Notes</span><i class="nl"></i></div></li></ol><div class="words"><span class="lbl">Words to borrow</span><span dir="auto">malty</span><span dir="auto">grassy</span><span dir="auto">floral</span><span dir="auto">honeyed</span><span dir="auto">roasted</span><span dir="auto">vegetal</span><span dir="auto">mineral</span><span dir="auto">creamy</span><span dir="auto">astringent</span></div></div>
+<footer class="s-foot"><span class="s-resp" dir="auto">This tasting is alcohol-free. Please tell the host about any allergies.</span><span class="s-meta" dir="auto">Willow Pattern Tea Room · Sunday 15 March, 15:00</span></footer>
+</article>
+<article class="sheet sheet-guest theme-brasserie" style="--w:215.9mm;--h:279.4mm;--k:1.0281">
+<header class="s-top"><p class="s-brand" dir="auto">Tea tasting</p><p class="s-doc">Tasting sheet · Flight 2 of 2</p></header>
+<div class="s-title-row"><div class="s-titles"><h1 class="s-title" dir="auto">Oolong and black</h1><p class="s-event" dir="auto">Quiet Hour at the Teahouse · hosted by Wen Halloran</p></div><p class="s-name"><span class="lbl">Taster</span><i></i></p></div>
+<div class="s-body"><ol class="rows"><li class="row"><span class="num">4</span><div class="mid"><p class="who"><b dir="auto">Iron Goddess</b><span class="sub" dir="auto">Example Tea Garden · Anxi, China</span></p><div class="score"><span class="lbl">Score, 1 to 10</span><div class="boxes"><span class="box"><i></i><u>1</u></span><span class="box"><i></i><u>2</u></span><span class="box"><i></i><u>3</u></span><span class="box"><i></i><u>4</u></span><span class="box"><i></i><u>5</u></span><span class="box"><i></i><u>6</u></span><span class="box"><i></i><u>7</u></span><span class="box"><i></i><u>8</u></span><span class="box"><i></i><u>9</u></span><span class="box"><i></i><u>10</u></span></div></div></div><div class="notes"><span class="lbl">Notes</span><i class="nl"></i></div></li>
+<li class="row"><span class="num">5</span><div class="mid"><p class="who"><b dir="auto">Highland Gold</b><span class="sub" dir="auto">Example Tea Estate · Alishan, Taiwan</span></p><div class="score"><span class="lbl">Score, 1 to 10</span><div class="boxes"><span class="box"><i></i><u>1</u></span><span class="box"><i></i><u>2</u></span><span class="box"><i></i><u>3</u></span><span class="box"><i></i><u>4</u></span><span class="box"><i></i><u>5</u></span><span class="box"><i></i><u>6</u></span><span class="box"><i></i><u>7</u></span><span class="box"><i></i><u>8</u></span><span class="box"><i></i><u>9</u></span><span class="box"><i></i><u>10</u></span></div></div></div><div class="notes"><span class="lbl">Notes</span><i class="nl"></i></div></li>
+<li class="row"><span class="num">6</span><div class="mid"><p class="who"><b dir="auto">Hillside Breakfast</b><span class="sub" dir="auto">Example Estate · Assam, India</span></p><div class="score"><span class="lbl">Score, 1 to 10</span><div class="boxes"><span class="box"><i></i><u>1</u></span><span class="box"><i></i><u>2</u></span><span class="box"><i></i><u>3</u></span><span class="box"><i></i><u>4</u></span><span class="box"><i></i><u>5</u></span><span class="box"><i></i><u>6</u></span><span class="box"><i></i><u>7</u></span><span class="box"><i></i><u>8</u></span><span class="box"><i></i><u>9</u></span><span class="box"><i></i><u>10</u></span></div></div></div><div class="notes"><span class="lbl">Notes</span><i class="nl"></i></div></li>
+<li class="row"><span class="num">7</span><div class="mid"><p class="who"><b dir="auto">Smoked Pine</b><span class="sub" dir="auto">Example Tea Garden · Wuyi, China</span></p><div class="score"><span class="lbl">Score, 1 to 10</span><div class="boxes"><span class="box"><i></i><u>1</u></span><span class="box"><i></i><u>2</u></span><span class="box"><i></i><u>3</u></span><span class="box"><i></i><u>4</u></span><span class="box"><i></i><u>5</u></span><span class="box"><i></i><u>6</u></span><span class="box"><i></i><u>7</u></span><span class="box"><i></i><u>8</u></span><span class="box"><i></i><u>9</u></span><span class="box"><i></i><u>10</u></span></div></div></div><div class="notes"><span class="lbl">Notes</span><i class="nl"></i></div></li></ol><div class="words"><span class="lbl">Words to borrow</span><span dir="auto">malty</span><span dir="auto">grassy</span><span dir="auto">floral</span><span dir="auto">honeyed</span><span dir="auto">roasted</span><span dir="auto">vegetal</span><span dir="auto">mineral</span><span dir="auto">creamy</span><span dir="auto">astringent</span></div></div>
+<footer class="s-foot"><span class="s-resp" dir="auto">This tasting is alcohol-free. Please tell the host about any allergies.</span><span class="s-meta" dir="auto">Willow Pattern Tea Room · Sunday 15 March, 15:00</span></footer>
+</article>
+<article class="sheet sheet-host theme-brasserie" style="--w:215.9mm;--h:279.4mm;--k:1.0281">
+<header class="s-top"><p class="s-brand" dir="auto">For the host</p><p class="s-doc">Host sheet · Reveal</p></header>
+<div class="s-title-row"><div class="s-titles"><h1 class="s-title" dir="auto">The reveal</h1><p class="s-event" dir="auto">Quiet Hour at the Teahouse · hosted by Wen Halloran</p></div><p class="s-intro">Names are printed on the guest sheets. Use this page for your own notes.</p></div>
+<div class="s-body"><table class="tbl"><thead><tr><th class="c-n">#</th><th>Item</th><th>Producer</th><th>Origin</th><th>Host notes</th></tr></thead><tbody><tr class="fl-h"><th colspan="5" dir="auto">Flight 1 · Green and white</th></tr><tr><td class="c-n">1</td><td><b dir="auto">Silver Needle</b></td><td><span dir="auto">Example Tea Garden</span></td><td><span dir="auto">Fujian, China</span></td><td class="c-notes"><span dir="auto">Steep 3 minutes at 80 degrees.</span></td></tr><tr><td class="c-n">2</td><td><b dir="auto">Dragon Well</b></td><td><span dir="auto">Example Tea Estate</span></td><td><span dir="auto">Zhejiang, China</span></td><td class="c-notes"><span dir="auto">Chestnut sweetness.</span></td></tr><tr><td class="c-n">3</td><td><b dir="auto">Sencha Morning</b></td><td><span dir="auto">Example Farm Co-op</span></td><td><span dir="auto">Shizuoka, Japan</span></td><td class="c-notes"><span dir="auto">Grassy. Steep 1 minute.</span></td></tr><tr class="fl-h"><th colspan="5" dir="auto">Flight 2 · Oolong and black</th></tr><tr><td class="c-n">4</td><td><b dir="auto">Iron Goddess</b></td><td><span dir="auto">Example Tea Garden</span></td><td><span dir="auto">Anxi, China</span></td><td class="c-notes"><span dir="auto">Orchid aroma.</span></td></tr><tr><td class="c-n">5</td><td><b dir="auto">Highland Gold</b></td><td><span dir="auto">Example Tea Estate</span></td><td><span dir="auto">Alishan, Taiwan</span></td><td class="c-notes"><span dir="auto">Creamy and floral.</span></td></tr><tr><td class="c-n">6</td><td><b dir="auto">Hillside Breakfast</b></td><td><span dir="auto">Example Estate</span></td><td><span dir="auto">Assam, India</span></td><td class="c-notes"><span dir="auto">Malty. Try it with milk.</span></td></tr><tr><td class="c-n">7</td><td><b dir="auto">Smoked Pine</b></td><td><span dir="auto">Example Tea Garden</span></td><td><span dir="auto">Wuyi, China</span></td><td class="c-notes"><span dir="auto">Smoky and sweet.</span></td></tr></tbody></table></div>
+<footer class="s-foot"><span class="s-resp" dir="auto">This tasting is alcohol-free. Please tell the host about any allergies.</span><span class="s-meta" dir="auto">Willow Pattern Tea Room · Sunday 15 March, 15:00</span></footer>
+</article>
+<article class="sheet sheet-mats theme-brasserie" style="--w:215.9mm;--h:279.4mm;--k:1.0281">
+<header class="s-top"><p class="s-brand" dir="auto">Tea tasting</p><p class="s-doc">Place mats · Cut along the lines</p></header>
+<div class="s-title-row"><div class="s-titles"><h1 class="s-title" dir="auto">Place mats</h1><p class="s-event" dir="auto">Quiet Hour at the Teahouse · hosted by Wen Halloran</p></div></div>
+<div class="s-body"><div class="mats"><section class="mat" style="--n:3"><header><span class="mat-kind" dir="auto">Quiet Hour at the Teahouse</span><span class="mat-flight" dir="auto">Flight 1 · Green and white</span></header><div class="circles"><div class="cw"><span class="circle"><b>1</b></span><em dir="auto">Silver Needle</em></div><div class="cw"><span class="circle"><b>2</b></span><em dir="auto">Dragon Well</em></div><div class="cw"><span class="circle"><b>3</b></span><em dir="auto">Sencha Morning</em></div></div></section><section class="mat" style="--n:4"><header><span class="mat-kind" dir="auto">Quiet Hour at the Teahouse</span><span class="mat-flight" dir="auto">Flight 2 · Oolong and black</span></header><div class="circles"><div class="cw"><span class="circle"><b>4</b></span><em dir="auto">Iron Goddess</em></div><div class="cw"><span class="circle"><b>5</b></span><em dir="auto">Highland Gold</em></div><div class="cw"><span class="circle"><b>6</b></span><em dir="auto">Hillside Breakfast</em></div><div class="cw"><span class="circle"><b>7</b></span><em dir="auto">Smoked Pine</em></div></div></section></div></div>
+<footer class="s-foot"><span class="s-resp" dir="auto">This tasting is alcohol-free. Please tell the host about any allergies.</span><span class="s-meta" dir="auto">Willow Pattern Tea Room · Sunday 15 March, 15:00</span></footer>
+</article>
+<article class="sheet sheet-results theme-brasserie" style="--w:215.9mm;--h:279.4mm;--k:1.0281">
+<header class="s-top"><p class="s-brand" dir="auto">Tea tasting</p><p class="s-doc">Results grid</p></header>
+<div class="s-title-row"><div class="s-titles"><h1 class="s-title" dir="auto">Results</h1><p class="s-event" dir="auto">Quiet Hour at the Teahouse · hosted by Wen Halloran</p></div><p class="s-intro">Scores out of 10. Total adds the column; average divides by the tasters who scored.</p></div>
+<div class="s-body"><table class="tbl res"><thead><tr><th class="c-n">#</th><th class="c-name">Item</th><th class="c-g"></th><th class="c-g"></th><th class="c-g"></th><th class="c-g"></th><th class="c-g"></th><th class="c-g"></th><th class="c-g"></th><th class="c-g"></th><th class="c-t">Total</th><th class="c-a">Avg</th><th class="c-r">Rank</th></tr></thead><tbody><tr><td class="c-n">1</td><td class="c-name"><span dir="auto">Silver Needle</span></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-t"></td><td class="c-a"></td><td class="c-r"></td></tr><tr><td class="c-n">2</td><td class="c-name"><span dir="auto">Dragon Well</span></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-t"></td><td class="c-a"></td><td class="c-r"></td></tr><tr><td class="c-n">3</td><td class="c-name"><span dir="auto">Sencha Morning</span></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-t"></td><td class="c-a"></td><td class="c-r"></td></tr><tr><td class="c-n">4</td><td class="c-name"><span dir="auto">Iron Goddess</span></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-t"></td><td class="c-a"></td><td class="c-r"></td></tr><tr><td class="c-n">5</td><td class="c-name"><span dir="auto">Highland Gold</span></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-t"></td><td class="c-a"></td><td class="c-r"></td></tr><tr><td class="c-n">6</td><td class="c-name"><span dir="auto">Hillside Breakfast</span></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-t"></td><td class="c-a"></td><td class="c-r"></td></tr><tr><td class="c-n">7</td><td class="c-name"><span dir="auto">Smoked Pine</span></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-t"></td><td class="c-a"></td><td class="c-r"></td></tr><tr class="gt"><td class="c-n"></td><td class="c-name">Taster total</td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td></td><td></td><td></td></tr></tbody></table></div>
+<footer class="s-foot"><span class="s-resp" dir="auto">This tasting is alcohol-free. Please tell the host about any allergies.</span><span class="s-meta" dir="auto">Willow Pattern Tea Room · Sunday 15 March, 15:00</span></footer>
+</article>
+<script>(function(){function fit(){var bad=0;document.querySelectorAll('.sheet').forEach(function(c){var b=c.querySelector('.s-body');var s=1;c.style.setProperty('--scale','1');while(b&&b.scrollHeight>b.clientHeight+1&&s>0.56){s=Math.round((s-0.03)*100)/100;c.style.setProperty('--scale',String(s));}c.setAttribute('data-scale',String(s));if(b&&b.scrollHeight>b.clientHeight+1)bad++;});document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saturday Cupping Table</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&amp;family=Karla:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:0}
+:root{--page-w:210mm;--page-h:297mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d8d2c6;min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:28px;padding:32px 16px}
+.sheet{position:relative;flex:none;width:var(--w);height:calc(var(--h) - .4mm);overflow:hidden;display:flex;flex-direction:column;
+  font-size:calc(var(--k) * var(--scale, 1) * 10pt);box-shadow:0 1px 2px rgba(0,0,0,.1),0 16px 40px rgba(0,0,0,.18);overflow-wrap:anywhere}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+body.previews{flex-direction:row;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:40px}
+@media print{
+  html,body{width:var(--page-w)}
+  body{background:none;padding:0;display:block;min-height:0}
+  .sheet{box-shadow:none;break-after:page;break-inside:avoid}
+  .sheet:last-child{break-after:auto}
+}
+.theme-field{--paper:#ebe1c6;--ink:#21392a;--head:#2b5a3a;--accent:#6f903f;--rule:#cdbf98;--rule2:#7f8e62;--mat:rgba(255,255,255,.3);--hf:"Fraunces","Iowan Old Style",Georgia,"Noto Naskh Arabic","Noto Serif JP",serif;--bf:"Karla","Avenir Next","Segoe UI",sans-serif,"Noto Naskh Arabic","Noto Sans JP";--nf:"Fraunces",Georgia,serif;--hw:600}
+.theme-field{background:var(--paper);color:var(--ink);font-family:var(--bf);padding:calc(var(--k)*13mm) calc(var(--k)*14mm) calc(var(--k)*9mm);line-height:1.3}
+.theme-field .s-top{flex:none;display:flex;justify-content:space-between;align-items:flex-end;gap:1em;padding-bottom:.55em;border-bottom:.3mm solid var(--accent)}
+.theme-field .s-brand{font-family:var(--hf);font-size:2.2em;line-height:1;color:var(--head)}
+.theme-field .s-doc{font-size:.95em;text-align:end;color:var(--head)}
+.theme-field .s-title-row{flex:none;display:flex;justify-content:space-between;align-items:flex-end;gap:1.2em;margin:1em 0 .5em}
+.theme-field .s-titles{min-width:0}
+.theme-field .s-title{font-family:var(--hf);font-size:1.7em;line-height:1.05;font-weight:var(--hw,500);color:var(--head)}
+.theme-field .s-event{font-size:.85em;opacity:.8;margin-top:.25em}
+.theme-field .s-name{flex:0 0 42%;display:flex;align-items:flex-end;gap:.6em}
+.theme-field .s-name i{flex:1;border-bottom:.25mm solid var(--ink);height:1.2em}
+.theme-field .s-intro{flex:0 1 46%;font-size:.8em;opacity:.8;text-align:end}
+.theme-field .lbl{font-size:.68em;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+.theme-field .s-body{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;overflow:hidden}
+.theme-field .rows{list-style:none;flex:1 1 auto;min-height:0;display:flex;flex-direction:column}
+.theme-field .row{flex:1 1 0;min-height:4.6em;max-height:24em;display:grid;grid-template-columns:2.7em minmax(0,1fr) minmax(0,1.4fr);column-gap:1.1em;padding:.7em 0;border-top:.2mm solid var(--rule)}
+.theme-field .row:first-child{border-top:0}
+.theme-field .num{font-family:var(--nf);font-size:2.3em;line-height:.95;color:var(--head)}
+.theme-field .mid{display:flex;flex-direction:column;justify-content:space-between;gap:.5em;min-width:0}
+.theme-field .who b{display:block;font-size:1.02em;font-weight:600;line-height:1.15}
+.theme-field .who .sub{display:block;font-size:.8em;opacity:.75;margin-top:.15em}
+.theme-field .who + .score{margin-top:auto}
+.theme-field .boxes{display:flex;flex-wrap:wrap;gap:.3em .35em;margin-top:.3em}
+.theme-field .box{display:inline-flex;flex-direction:column;align-items:center;gap:.15em;font-size:.65em}
+.theme-field .box i{display:block;width:2em;height:2em;border:.25mm solid var(--ink)}
+.theme-field .box u{text-decoration:none;opacity:.6;font-size:.9em}
+.theme-field .big-score{display:flex;align-items:flex-end;gap:.4em;margin-top:.3em}
+.theme-field .big-score i{display:block;width:5.2em;height:2.5em;border:.3mm solid var(--ink)}
+.theme-field .big-score u{text-decoration:none;font-size:1.05em;opacity:.8}
+.theme-field .notes{display:flex;flex-direction:column;min-width:0}
+.theme-field .nl{flex:1;display:block;min-height:1.2em;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent calc(2.2em - .32mm),var(--rule2) calc(2.2em - .32mm),var(--rule2) 2.2em);background-position:0 .3em;background-clip:content-box}
+.theme-field .words{flex:none;display:flex;flex-wrap:wrap;align-items:center;gap:.35em .5em;padding-top:.8em;border-top:.2mm solid var(--rule);font-size:.8em}
+.theme-field .words .lbl{margin-inline-end:.4em}
+.theme-field .words span:not(.lbl){border:.2mm solid var(--rule2);padding:.08em .65em;border-radius:1em}
+.theme-field .s-foot{flex:none;display:flex;justify-content:space-between;gap:1.5em;margin-top:.9em;padding-top:.5em;border-top:.2mm solid var(--rule);font-size:.7em;opacity:.85}
+.theme-field .s-meta{white-space:nowrap}
+.theme-field .tbl{width:100%;border-collapse:collapse;font-size:.88em}
+.theme-field .tbl th{font-size:.72em;letter-spacing:.1em;text-transform:uppercase;text-align:start;font-weight:600;padding:.4em .5em;border-bottom:.35mm solid var(--accent)}
+.theme-field .tbl td{padding:.55em .5em;border-bottom:.2mm solid var(--rule);vertical-align:top}
+.theme-field .tbl .c-n{width:2.4em;font-family:var(--nf);font-size:1.15em;color:var(--head)}
+.theme-field .tbl .fl-h th{padding-top:1.1em;font-size:.8em;color:var(--head);border-bottom:.2mm solid var(--rule2)}
+.theme-field .tbl .c-notes{opacity:.85}
+.theme-field .res{table-layout:fixed;font-size:.84em}
+.theme-field .res .c-n{width:2.2em}
+.theme-field .res .c-name{width:12em}
+.theme-field .res .c-t,.theme-field .res .c-a,.theme-field .res .c-r{width:4.6em;text-align:center;white-space:nowrap}
+.theme-field .res td{height:3.1em;padding:.2em .3em;border:.2mm solid var(--rule2)}
+.theme-field .res th{border:.2mm solid var(--rule2);border-bottom:.35mm solid var(--accent)}
+.theme-field .res .c-g{height:6.5em;vertical-align:bottom;padding:.3em 0}
+.theme-field .res .c-g span{display:block;writing-mode:vertical-rl;transform:rotate(180deg);margin:0 auto;max-height:6em;overflow:hidden;font-size:1.1em;letter-spacing:0;text-transform:none;font-weight:500}
+.theme-field .res .c-s,.theme-field .res .c-t,.theme-field .res .c-a,.theme-field .res .c-r{text-align:center;font-variant-numeric:tabular-nums}
+.theme-field .res .c-a{font-weight:700;color:var(--head)}
+.theme-field .res .gt td{font-weight:600;border-top:.35mm solid var(--accent)}
+.theme-field .mats{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;gap:1.1em}
+.theme-field .mat{flex:0 1 19em;min-height:0;display:flex;flex-direction:column;padding:.8em 1.2em .6em;border:.25mm dashed var(--rule2);background:var(--mat)}
+.theme-field .mat header{flex:none;display:flex;justify-content:space-between;gap:1em;font-size:.85em;padding-bottom:.4em;border-bottom:.3mm solid var(--accent)}
+.theme-field .mat-kind{font-family:var(--hf);color:var(--head);font-size:1.1em}
+.theme-field .mat-flight{text-align:end;opacity:.85}
+.theme-field .circles{flex:1 1 auto;min-height:0;display:flex;align-items:center;justify-content:space-evenly;gap:.4em}
+.theme-field .cw{flex:0 1 auto;width:min(calc(100% / var(--n) - .5em),11em);display:flex;flex-direction:column;align-items:center;gap:.35em;min-width:0}
+.theme-field .circle{display:block;position:relative;width:100%;aspect-ratio:1;border:.3mm solid var(--head);border-radius:50%}
+.theme-field .circle b{position:absolute;inset-inline-start:50%;top:.35em;transform:translateX(-50%);font-family:var(--nf);font-size:1.3em;font-weight:500;color:var(--head);opacity:.55}
+.theme-field .cw em{font-size:.7em;font-style:normal;text-align:center;line-height:1.15;opacity:.85}
+
+.theme-field{background-image:radial-gradient(rgba(33,57,42,.06) .35mm,transparent .4mm);background-size:2.2mm 2.2mm}
+.theme-field .s-top{border-bottom:.9mm solid var(--head)}
+.theme-field .s-brand{font-size:2em;font-weight:600;letter-spacing:-.01em}
+.theme-field .s-doc{font-weight:700;letter-spacing:.04em}
+.theme-field .s-title{font-size:1.65em;font-weight:600}
+.theme-field .rows{gap:.55em}
+.theme-field .row{border:0;background:rgba(255,255,255,.42);border-radius:1.1em;padding:.7em 1em;column-gap:1em}
+.theme-field .num{font-weight:600;font-size:2.1em;color:var(--accent)}
+.theme-field .box i{border-radius:50%;background:rgba(255,255,255,.55);border-color:var(--head)}
+.theme-field .big-score i{border-radius:.7em;background:rgba(255,255,255,.55)}
+.theme-field .words span:not(.lbl){background:var(--accent);color:#fff;border:0;font-weight:600}
+.theme-field .tbl th{color:var(--head);border-bottom-width:.6mm;border-bottom-color:var(--head)}
+.theme-field .res th,.theme-field .res td{background:rgba(255,255,255,.3)}
+.theme-field .circle{background:rgba(255,255,255,.5);border-color:var(--head);border-width:.5mm}
+.theme-field .mat{border:0;border-radius:1.4em;background:rgba(255,255,255,.4)}
+.theme-field .mat header{border-bottom-style:dotted}
+</style>
+</head>
+<body>
+<article class="sheet sheet-guest theme-field" style="--w:210mm;--h:297mm;--k:1.0000">
+<header class="s-top"><p class="s-brand" dir="auto">Coffee cupping</p><p class="s-doc">Tasting sheet · Flight 1 of 3 · Blind</p></header>
+<div class="s-title-row"><div class="s-titles"><h1 class="s-title" dir="auto">Washed lots</h1><p class="s-event" dir="auto">Saturday Cupping Table · hosted by Ines Calloway</p></div><p class="s-name"><span class="lbl">Taster</span><i></i></p></div>
+<div class="s-body"><ol class="rows"><li class="row"><span class="num">1</span><div class="mid"><div class="score"><span class="lbl">Score, out of 100</span><div class="big-score"><i></i><u>/ 100</u></div></div></div><div class="notes"><span class="lbl">Notes</span><i class="nl"></i></div></li>
+<li class="row"><span class="num">2</span><div class="mid"><div class="score"><span class="lbl">Score, out of 100</span><div class="big-score"><i></i><u>/ 100</u></div></div></div><div class="notes"><span class="lbl">Notes</span><i class="nl"></i></div></li>
+<li class="row"><span class="num">3</span><div class="mid"><div class="score"><span class="lbl">Score, out of 100</span><div class="big-score"><i></i><u>/ 100</u></div></div></div><div class="notes"><span class="lbl">Notes</span><i class="nl"></i></div></li>
+<li class="row"><span class="num">4</span><div class="mid"><div class="score"><span class="lbl">Score, out of 100</span><div class="big-score"><i></i><u>/ 100</u></div></div></div><div class="notes"><span class="lbl">Notes</span><i class="nl"></i></div></li></ol><div class="words"><span class="lbl">Words to borrow</span><span dir="auto">jasmine</span><span dir="auto">stone fruit</span><span dir="auto">cocoa</span><span dir="auto">caramel</span><span dir="auto">citrus</span><span dir="auto">tea-like</span><span dir="auto">nutty</span><span dir="auto">floral</span><span dir="auto">honey</span><span dir="auto">smoky</span></div></div>
+<footer class="s-foot"><span class="s-resp" dir="auto"></span><span class="s-meta" dir="auto">Tin Kettle Roasters · Saturday 7 February</span></footer>
+</article>
+<article class="sheet sheet-guest theme-field" style="--w:210mm;--h:297mm;--k:1.0000">
+<header class="s-top"><p class="s-brand" dir="auto">Coffee cupping</p><p class="s-doc">Tasting sheet · Flight 2 of 3 · Blind</p></header>
+<div class="s-title-row"><div class="s-titles"><h1 class="s-title" dir="auto">Naturals and honeys</h1><p class="s-event" dir="auto">Saturday Cupping Table · hosted by Ines Calloway</p></div><p class="s-name"><span class="lbl">Taster</span><i></i></p></div>
+<div class="s-body"><ol class="rows"><li class="row"><span class="num">5</span><div class="mid"><div class="score"><span class="lbl">Score, out of 100</span><div class="big-score"><i></i><u>/ 100</u></div></div></div><div class="notes"><span class="lbl">Notes</span><i class="nl"></i></div></li>
+<li class="row"><span class="num">6</span><div class="mid"><div class="score"><span class="lbl">Score, out of 100</span><div class="big-score"><i></i><u>/ 100</u></div></div></div><div class="notes"><span class="lbl">Notes</span><i class="nl"></i></div></li>
+<li class="row"><span class="num">7</span><div class="mid"><div class="score"><span class="lbl">Score, out of 100</span><div class="big-score"><i></i><u>/ 100</u></div></div></div><div class="notes"><span class="lbl">Notes</span><i class="nl"></i></div></li></ol><div class="words"><span class="lbl">Words to borrow</span><span dir="auto">jasmine</span><span dir="auto">stone fruit</span><span dir="auto">cocoa</span><span dir="auto">caramel</span><span dir="auto">citrus</span><span dir="auto">tea-like</span><span dir="auto">nutty</span><span dir="auto">floral</span><span dir="auto">honey</span><span dir="auto">smoky</span></div></div>
+<footer class="s-foot"><span class="s-resp" dir="auto"></span><span class="s-meta" dir="auto">Tin Kettle Roasters · Saturday 7 February</span></footer>
+</article>
+<article class="sheet sheet-guest theme-field" style="--w:210mm;--h:297mm;--k:1.0000">
+<header class="s-top"><p class="s-brand" dir="auto">Coffee cupping</p><p class="s-doc">Tasting sheet · Flight 3 of 3 · Blind</p></header>
+<div class="s-title-row"><div class="s-titles"><h1 class="s-title" dir="auto">The wildcard</h1><p class="s-event" dir="auto">Saturday Cupping Table · hosted by Ines Calloway</p></div><p class="s-name"><span class="lbl">Taster</span><i></i></p></div>
+<div class="s-body"><ol class="rows"><li class="row"><span class="num">8</span><div class="mid"><div class="score"><span class="lbl">Score, out of 100</span><div class="big-score"><i></i><u>/ 100</u></div></div></div><div class="notes"><span class="lbl">Notes</span><i class="nl"></i></div></li>
+<li class="row"><span class="num">9</span><div class="mid"><div class="score"><span class="lbl">Score, out of 100</span><div class="big-score"><i></i><u>/ 100</u></div></div></div><div class="notes"><span class="lbl">Notes</span><i class="nl"></i></div></li></ol><div class="words"><span class="lbl">Words to borrow</span><span dir="auto">jasmine</span><span dir="auto">stone fruit</span><span dir="auto">cocoa</span><span dir="auto">caramel</span><span dir="auto">citrus</span><span dir="auto">tea-like</span><span dir="auto">nutty</span><span dir="auto">floral</span><span dir="auto">honey</span><span dir="auto">smoky</span></div></div>
+<footer class="s-foot"><span class="s-resp" dir="auto"></span><span class="s-meta" dir="auto">Tin Kettle Roasters · Saturday 7 February</span></footer>
+</article>
+<article class="sheet sheet-host theme-field" style="--w:210mm;--h:297mm;--k:1.0000">
+<header class="s-top"><p class="s-brand" dir="auto">For the host</p><p class="s-doc">Host sheet · Reveal</p></header>
+<div class="s-title-row"><div class="s-titles"><h1 class="s-title" dir="auto">The reveal</h1><p class="s-event" dir="auto">Saturday Cupping Table · hosted by Ines Calloway</p></div><p class="s-intro">Blind tasting. Guest sheets and mats show numbers only. Keep this page out of sight until the reveal.</p></div>
+<div class="s-body"><table class="tbl"><thead><tr><th class="c-n">#</th><th>Item</th><th>Producer</th><th>Origin</th><th>Host notes</th></tr></thead><tbody><tr class="fl-h"><th colspan="5" dir="auto">Flight 1 · Washed lots</th></tr><tr><td class="c-n">1</td><td><b dir="auto">Hill Station, Kenya</b></td><td><span dir="auto">Example Coffee Collective</span></td><td><span dir="auto">Nyeri, Kenya</span></td><td class="c-notes"><span dir="auto">Bright and blackcurrant. Roast date 3 Feb.</span></td></tr><tr><td class="c-n">2</td><td><b dir="auto">Cloudstep, Colombia</b></td><td><span dir="auto">Cooperativa Alta Niebla</span></td><td><span dir="auto">Huila, Colombia</span></td><td class="c-notes"><span dir="auto">Sweet, clean, caramel.</span></td></tr><tr><td class="c-n">3</td><td><b dir="auto">River Bend, Ethiopia</b></td><td><span dir="auto">Example Washing Station</span></td><td><span dir="auto">Yirgacheffe, Ethiopia</span></td><td class="c-notes"><span dir="auto">Floral, tea-like.</span></td></tr><tr><td class="c-n">4</td><td><b dir="auto">Stonepath, Guatemala</b></td><td><span dir="auto">Finca Piedra Alta</span></td><td><span dir="auto">Huehuetenango, Guatemala</span></td><td class="c-notes"><span dir="auto">Cocoa and orange.</span></td></tr><tr class="fl-h"><th colspan="5" dir="auto">Flight 2 · Naturals and honeys</th></tr><tr><td class="c-n">5</td><td><b dir="auto">Red Mill, Costa Rica</b></td><td><span dir="auto">Example Micro Mill</span></td><td><span dir="auto">Tarrazú, Costa Rica</span></td><td class="c-notes"><span dir="auto">Honey process. Syrupy.</span></td></tr><tr><td class="c-n">6</td><td><b dir="auto">Sunbaked, Brazil</b></td><td><span dir="auto">Fazenda Pedra Clara</span></td><td><span dir="auto">Minas Gerais, Brazil</span></td><td class="c-notes"><span dir="auto">Natural. Nutty and low acid.</span></td></tr><tr><td class="c-n">7</td><td><b dir="auto">Lakeside, Rwanda</b></td><td><span dir="auto">Example Cooperative</span></td><td><span dir="auto">Lake Kivu, Rwanda</span></td><td class="c-notes"><span dir="auto">Natural. Red fruit.</span></td></tr><tr class="fl-h"><th colspan="5" dir="auto">Flight 3 · The wildcard</th></tr><tr><td class="c-n">8</td><td><b dir="auto">Island Roast, Indonesia</b></td><td><span dir="auto">Example Roastery</span></td><td><span dir="auto">Sumatra, Indonesia</span></td><td class="c-notes"><span dir="auto">Wet-hulled. Earthy and heavy.</span></td></tr><tr><td class="c-n">9</td><td><b dir="auto">Decaf Sugarcane, Colombia</b></td><td><span dir="auto">Cooperativa Alta Niebla</span></td><td><span dir="auto">Huila, Colombia</span></td><td class="c-notes"><span dir="auto">The decaf. Do not tell anyone.</span></td></tr></tbody></table></div>
+<footer class="s-foot"><span class="s-resp" dir="auto"></span><span class="s-meta" dir="auto">Tin Kettle Roasters · Saturday 7 February</span></footer>
+</article>
+<article class="sheet sheet-mats theme-field" style="--w:210mm;--h:297mm;--k:1.0000">
+<header class="s-top"><p class="s-brand" dir="auto">Coffee cupping</p><p class="s-doc">Place mats · Cut along the lines</p></header>
+<div class="s-title-row"><div class="s-titles"><h1 class="s-title" dir="auto">Place mats</h1><p class="s-event" dir="auto">Saturday Cupping Table · hosted by Ines Calloway</p></div></div>
+<div class="s-body"><div class="mats"><section class="mat" style="--n:4"><header><span class="mat-kind" dir="auto">Saturday Cupping Table</span><span class="mat-flight" dir="auto">Flight 1 · Washed lots</span></header><div class="circles"><div class="cw"><span class="circle"><b>1</b></span></div><div class="cw"><span class="circle"><b>2</b></span></div><div class="cw"><span class="circle"><b>3</b></span></div><div class="cw"><span class="circle"><b>4</b></span></div></div></section><section class="mat" style="--n:3"><header><span class="mat-kind" dir="auto">Saturday Cupping Table</span><span class="mat-flight" dir="auto">Flight 2 · Naturals and honeys</span></header><div class="circles"><div class="cw"><span class="circle"><b>5</b></span></div><div class="cw"><span class="circle"><b>6</b></span></div><div class="cw"><span class="circle"><b>7</b></span></div></div></section><section class="mat" style="--n:2"><header><span class="mat-kind" dir="auto">Saturday Cupping Table</span><span class="mat-flight" dir="auto">Flight 3 · The wildcard</span></header><div class="circles"><div class="cw"><span class="circle"><b>8</b></span></div><div class="cw"><span class="circle"><b>9</b></span></div></div></section></div></div>
+<footer class="s-foot"><span class="s-resp" dir="auto"></span><span class="s-meta" dir="auto">Tin Kettle Roasters · Saturday 7 February</span></footer>
+</article>
+<article class="sheet sheet-results theme-field" style="--w:210mm;--h:297mm;--k:1.0000">
+<header class="s-top"><p class="s-brand" dir="auto">Coffee cupping</p><p class="s-doc">Results grid</p></header>
+<div class="s-title-row"><div class="s-titles"><h1 class="s-title" dir="auto">Results</h1><p class="s-event" dir="auto">Saturday Cupping Table · hosted by Ines Calloway</p></div><p class="s-intro">Scores out of 100. Total adds the column; average divides by the tasters who scored.</p></div>
+<div class="s-body"><table class="tbl res"><thead><tr><th class="c-n">#</th><th class="c-name">Item</th><th class="c-g"></th><th class="c-g"></th><th class="c-g"></th><th class="c-g"></th><th class="c-g"></th><th class="c-g"></th><th class="c-g"></th><th class="c-g"></th><th class="c-t">Total</th><th class="c-a">Avg</th><th class="c-r">Rank</th></tr></thead><tbody><tr><td class="c-n">1</td><td class="c-name"><span dir="auto">Hill Station, Kenya</span></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-t"></td><td class="c-a"></td><td class="c-r"></td></tr><tr><td class="c-n">2</td><td class="c-name"><span dir="auto">Cloudstep, Colombia</span></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-t"></td><td class="c-a"></td><td class="c-r"></td></tr><tr><td class="c-n">3</td><td class="c-name"><span dir="auto">River Bend, Ethiopia</span></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-t"></td><td class="c-a"></td><td class="c-r"></td></tr><tr><td class="c-n">4</td><td class="c-name"><span dir="auto">Stonepath, Guatemala</span></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-t"></td><td class="c-a"></td><td class="c-r"></td></tr><tr><td class="c-n">5</td><td class="c-name"><span dir="auto">Red Mill, Costa Rica</span></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-t"></td><td class="c-a"></td><td class="c-r"></td></tr><tr><td class="c-n">6</td><td class="c-name"><span dir="auto">Sunbaked, Brazil</span></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-t"></td><td class="c-a"></td><td class="c-r"></td></tr><tr><td class="c-n">7</td><td class="c-name"><span dir="auto">Lakeside, Rwanda</span></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-t"></td><td class="c-a"></td><td class="c-r"></td></tr><tr><td class="c-n">8</td><td class="c-name"><span dir="auto">Island Roast, Indonesia</span></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-t"></td><td class="c-a"></td><td class="c-r"></td></tr><tr><td class="c-n">9</td><td class="c-name"><span dir="auto">Decaf Sugarcane, Colombia</span></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-t"></td><td class="c-a"></td><td class="c-r"></td></tr><tr class="gt"><td class="c-n"></td><td class="c-name">Taster total</td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td></td><td></td><td></td></tr></tbody></table></div>
+<footer class="s-foot"><span class="s-resp" dir="auto"></span><span class="s-meta" dir="auto">Tin Kettle Roasters · Saturday 7 February</span></footer>
+</article>
+<script>(function(){function fit(){var bad=0;document.querySelectorAll('.sheet').forEach(function(c){var b=c.querySelector('.s-body');var s=1;c.style.setProperty('--scale','1');while(b&&b.scrollHeight>b.clientHeight+1&&s>0.56){s=Math.round((s-0.03)*100)/100;c.style.setProperty('--scale',String(s));}c.setAttribute('data-scale',String(s));if(b&&b.scrollHeight>b.clientHeight+1)bad++;});document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

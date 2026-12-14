@@ -1,0 +1,33 @@
+{
+  "event": "Quiet Hour at the Teahouse",
+  "host": "Wen Halloran",
+  "date": "Sunday 15 March, 15:00",
+  "venue": "Willow Pattern Tea Room",
+  "kind": "tea",
+  "scale": 10,
+  "blind": false,
+  "words": ["malty", "grassy", "floral", "honeyed", "roasted", "vegetal", "mineral", "creamy", "astringent"],
+  "responsible": "This tasting is alcohol-free. Please tell the host about any allergies.",
+  "flights": [
+    {
+      "name": "Green and white",
+      "items": [
+        { "name": "Silver Needle", "producer": "Example Tea Garden", "origin": "Fujian, China", "notes": "Steep 3 minutes at 80 degrees." },
+        { "name": "Dragon Well", "producer": "Example Tea Estate", "origin": "Zhejiang, China", "notes": "Chestnut sweetness." },
+        { "name": "Sencha Morning", "producer": "Example Farm Co-op", "origin": "Shizuoka, Japan", "notes": "Grassy. Steep 1 minute." }
+      ]
+    },
+    {
+      "name": "Oolong and black",
+      "items": [
+        { "name": "Iron Goddess", "producer": "Example Tea Garden", "origin": "Anxi, China", "notes": "Orchid aroma." },
+        { "name": "Highland Gold", "producer": "Example Tea Estate", "origin": "Alishan, Taiwan", "notes": "Creamy and floral." },
+        { "name": "Hillside Breakfast", "producer": "Example Estate", "origin": "Assam, India", "notes": "Malty. Try it with milk." },
+        { "name": "Smoked Pine", "producer": "Example Tea Garden", "origin": "Wuyi, China", "notes": "Smoky and sweet." }
+      ]
+    }
+  ],
+  "theme": "field",
+  "paper": "letter",
+  "lang": "en"
+}

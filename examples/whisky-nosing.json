@@ -1,0 +1,30 @@
+{
+  "event": "Burns Night Dram Flight",
+  "host": "Callum Reyes",
+  "date": "Saturday 24 January",
+  "venue": "The Copper Still",
+  "kind": "whisky",
+  "scale": 20,
+  "blind": false,
+  "words": ["peat", "honey", "vanilla", "sherry", "orange peel", "brine", "oak", "smoke", "toffee", "heather"],
+  "flights": [
+    {
+      "name": "Highland and Speyside",
+      "items": [
+        { "name": "Glen Arran Ten", "producer": "Example Distillery", "origin": "Highland, Scotland", "notes": "Ex-bourbon. Honey and pear." },
+        { "name": "Mossburn 12", "producer": "Mossburn Distillers", "origin": "Speyside, Scotland", "notes": "Sherry cask. Raisin and spice." },
+        { "name": "Aldercraig Cask Strength", "producer": "Example Distillery", "origin": "Speyside, Scotland", "notes": "58 percent. Add water drop by drop." }
+      ]
+    },
+    {
+      "name": "Islay and islands",
+      "items": [
+        { "name": "Black Skerry", "producer": "Example Islay Distillers", "origin": "Islay, Scotland", "notes": "Heavily peated. Brine and bonfire." },
+        { "name": "Harbour Light 8", "producer": "Example Island Distillery", "origin": "Orkney, Scotland", "notes": "Heather smoke and honey." }
+      ]
+    }
+  ],
+  "theme": "brasserie",
+  "paper": "a4",
+  "lang": "en"
+}

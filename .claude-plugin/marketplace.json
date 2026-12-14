@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "tasting-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Give your agent the line-up, get tasting sheets and score cards to print. Install via /plugin marketplace add isatimur/tasting-md or npx skills add isatimur/tasting-md.",
+  "plugins": [
+    {
+      "name": "tasting-md",
+      "source": "./",
+      "description": "tasting-md skill: rough notes → JSON → validate → theme previews → one print-ready HTML file.",
+      "homepage": "https://isatimur.github.io/tasting-md/",
+      "license": "MIT",
+      "keywords": ["print", "html", "pdf", "agent-skill"]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/tasting-md/main/schema/tasting-md.schema.json",
+  "event": "Autumn Claret Evening",
+  "host": "Marguerite Voss",
+  "date": "Friday 20 November",
+  "venue": "The Long Table, Alderbank",
+  "kind": "wine",
+  "scale": 5,
+  "blind": true,
+  "words": ["blackcurrant", "cedar", "violet", "leather", "plum", "graphite", "tobacco", "cherry", "pepper", "earth"],
+  "flights": [
+    {
+      "name": "Left bank reds",
+      "items": [
+        { "name": "Château Brenmoor 2018", "producer": "Domaine Brenmoor", "origin": "Médoc, France", "notes": "Cabernet-led. Decant for an hour." },
+        { "name": "Clos des Aubépines 2016", "producer": "Famille Lestrade", "origin": "Pauillac, France", "notes": "The oldest bottle. Serve second." },
+        { "name": "Valle Serrano Reserva 2019", "producer": "Bodegas Serrano Alta", "origin": "Mendoza, Argentina", "notes": "The ringer. Ripe and plush." }
+      ]
+    },
+    {
+      "name": "Right bank and beyond",
+      "items": [
+        { "name": "Les Hauts Merlots 2017", "producer": "Maison Cardel", "origin": "Saint-Émilion, France", "notes": "Merlot with a little Cabernet Franc." },
+        { "name": "Stonebridge Estate Merlot 2020", "producer": "Stonebridge Vineyards", "origin": "Walla Valley, USA", "notes": "Newer oak, sweeter fruit." },
+        { "name": "Quinta da Ribeira Tinto 2018", "producer": "Quinta da Ribeira", "origin": "Douro, Portugal", "notes": "Touriga Nacional blend." }
+      ]
+    }
+  ],
+  "guests": [
+    { "name": "Amara", "scores": [4, 5, 3, 4, 3, 4] },
+    { "name": "Benedikt", "scores": [3, 5, 4, 4, 2, 3] },
+    { "name": "Cosima", "scores": [4, 4, 4, 5, 3, 3] },
+    { "name": "Dario", "scores": [5, 5, 3, 4, 2, 4] },
+    { "name": "Elodie", "scores": [3, 4, 4, 5, 3, null] }
+  ],
+  "theme": "claret",
+  "paper": "a4",
+  "lang": "en"
+}

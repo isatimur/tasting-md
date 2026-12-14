@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>tasting</title>
+  <rect width="64" height="64" rx="12" fill="#4a0f1c"/>
+  <rect x="12" y="8" width="40" height="48" rx="3" fill="#f4ebda"/>
+  <path d="M17 18h30" stroke="#b08a4a" stroke-width="2.5"/>
+  <circle cx="24" cy="32" r="5.5" fill="none" stroke="#5b1424" stroke-width="2.5"/>
+  <circle cx="40" cy="32" r="5.5" fill="none" stroke="#5b1424" stroke-width="2.5"/>
+  <path d="M18 46h28" stroke="#b08a4a" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tasting social preview</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&amp;family=Newsreader:wght@400;600&amp;display=swap">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body { background: radial-gradient(70% 90% at 80% 10%, rgba(201,164,92,.25), transparent 65%), #4a0f1c; color: #f4ebda; font-family: "Newsreader", Georgia, serif; position: relative; }
+  .copy { position: absolute; left: 80px; top: 0; bottom: 0; width: 560px; display: flex; flex-direction: column; justify-content: center; gap: 18px; }
+  h1 { font-family: "Cormorant Garamond", Georgia, serif; font-style: italic; font-weight: 500; font-size: 170px; line-height: .9; letter-spacing: -.02em; }
+  p { font-family: "Cormorant Garamond", Georgia, serif; font-style: italic; font-size: 38px; line-height: 1.12; max-width: 520px; }
+  .tags { font: 500 20px/1 "Newsreader", Georgia, serif; display: flex; gap: 14px; margin-top: 10px; }
+  .tags span { border: 1px solid #b08a4a; padding: 8px 14px; border-radius: 30px; color: #d9c9aa; }
+  .card { position: absolute; background: #f4ebda; box-shadow: 0 2px 4px rgba(0,0,0,.3), 0 30px 60px rgba(0,0,0,.55); overflow: hidden; }
+  .card img { width: 100%; display: block; }
+  .a { width: 330px; height: 466px; right: 250px; top: 80px; transform: rotate(-5deg); }
+  .b { width: 330px; height: 215px; right: 56px; top: 130px; transform: rotate(4deg); }
+  .b img { margin-top: -26px; }
+  .c { width: 280px; height: 170px; right: 120px; bottom: 56px; transform: rotate(-2deg); }
+  .c img { margin-top: -30px; }
+  .rule { position: absolute; left: 0; right: 0; bottom: 0; height: 10px; background: #b08a4a; }
+</style>
+</head>
+<body>
+  <div class="copy">
+    <h1>tasting</h1>
+    <p>Give your agent the line-up, get tasting sheets and score cards to print.</p>
+    <div class="tags"><span>agent skill</span><span>zero-dep CLI</span><span>MIT</span></div>
+  </div>
+  <div class="card a"><img src="../../site/shots/claret.jpg" alt=""></div>
+  <div class="card b"><img src="../../site/shots/claret-mats.jpg" alt=""></div>
+  <div class="card c"><img src="../../site/shots/claret-results.jpg" alt=""></div>
+  <div class="rule"></div>
+</body>
+</html>

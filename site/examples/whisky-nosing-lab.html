@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Burns Night Dram Flight</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:0}
+:root{--page-w:210mm;--page-h:297mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d8d2c6;min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:28px;padding:32px 16px}
+.sheet{position:relative;flex:none;width:var(--w);height:calc(var(--h) - .4mm);overflow:hidden;display:flex;flex-direction:column;
+  font-size:calc(var(--k) * var(--scale, 1) * 10pt);box-shadow:0 1px 2px rgba(0,0,0,.1),0 16px 40px rgba(0,0,0,.18);overflow-wrap:anywhere}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+body.previews{flex-direction:row;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:40px}
+@media print{
+  html,body{width:var(--page-w)}
+  body{background:none;padding:0;display:block;min-height:0}
+  .sheet{box-shadow:none;break-after:page;break-inside:avoid}
+  .sheet:last-child{break-after:auto}
+}
+.theme-lab{--paper:#fbfdfd;--ink:#0e2631;--head:#0a6a72;--accent:#0a8a90;--rule:#c3d8db;--rule2:#7fa6ab;--mat:rgba(10,138,144,.05);--hf:"IBM Plex Mono","SF Mono",ui-monospace,Menlo,"Noto Sans Arabic","Noto Sans JP",monospace;--bf:"IBM Plex Sans","Helvetica Neue",Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;--nf:"IBM Plex Mono",ui-monospace,monospace;--hw:500}
+.theme-lab{background:var(--paper);color:var(--ink);font-family:var(--bf);padding:calc(var(--k)*13mm) calc(var(--k)*14mm) calc(var(--k)*9mm);line-height:1.3}
+.theme-lab .s-top{flex:none;display:flex;justify-content:space-between;align-items:flex-end;gap:1em;padding-bottom:.55em;border-bottom:.3mm solid var(--accent)}
+.theme-lab .s-brand{font-family:var(--hf);font-size:2.2em;line-height:1;color:var(--head)}
+.theme-lab .s-doc{font-size:.95em;text-align:end;color:var(--head)}
+.theme-lab .s-title-row{flex:none;display:flex;justify-content:space-between;align-items:flex-end;gap:1.2em;margin:1em 0 .5em}
+.theme-lab .s-titles{min-width:0}
+.theme-lab .s-title{font-family:var(--hf);font-size:1.7em;line-height:1.05;font-weight:var(--hw,500);color:var(--head)}
+.theme-lab .s-event{font-size:.85em;opacity:.8;margin-top:.25em}
+.theme-lab .s-name{flex:0 0 42%;display:flex;align-items:flex-end;gap:.6em}
+.theme-lab .s-name i{flex:1;border-bottom:.25mm solid var(--ink);height:1.2em}
+.theme-lab .s-intro{flex:0 1 46%;font-size:.8em;opacity:.8;text-align:end}
+.theme-lab .lbl{font-size:.68em;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+.theme-lab .s-body{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;overflow:hidden}
+.theme-lab .rows{list-style:none;flex:1 1 auto;min-height:0;display:flex;flex-direction:column}
+.theme-lab .row{flex:1 1 0;min-height:4.6em;max-height:24em;display:grid;grid-template-columns:2.7em minmax(0,1fr) minmax(0,1.4fr);column-gap:1.1em;padding:.7em 0;border-top:.2mm solid var(--rule)}
+.theme-lab .row:first-child{border-top:0}
+.theme-lab .num{font-family:var(--nf);font-size:2.3em;line-height:.95;color:var(--head)}
+.theme-lab .mid{display:flex;flex-direction:column;justify-content:space-between;gap:.5em;min-width:0}
+.theme-lab .who b{display:block;font-size:1.02em;font-weight:600;line-height:1.15}
+.theme-lab .who .sub{display:block;font-size:.8em;opacity:.75;margin-top:.15em}
+.theme-lab .who + .score{margin-top:auto}
+.theme-lab .boxes{display:flex;flex-wrap:wrap;gap:.3em .35em;margin-top:.3em}
+.theme-lab .box{display:inline-flex;flex-direction:column;align-items:center;gap:.15em;font-size:.65em}
+.theme-lab .box i{display:block;width:2em;height:2em;border:.25mm solid var(--ink)}
+.theme-lab .box u{text-decoration:none;opacity:.6;font-size:.9em}
+.theme-lab .big-score{display:flex;align-items:flex-end;gap:.4em;margin-top:.3em}
+.theme-lab .big-score i{display:block;width:5.2em;height:2.5em;border:.3mm solid var(--ink)}
+.theme-lab .big-score u{text-decoration:none;font-size:1.05em;opacity:.8}
+.theme-lab .notes{display:flex;flex-direction:column;min-width:0}
+.theme-lab .nl{flex:1;display:block;min-height:1.2em;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent calc(2.2em - .32mm),var(--rule2) calc(2.2em - .32mm),var(--rule2) 2.2em);background-position:0 .3em;background-clip:content-box}
+.theme-lab .words{flex:none;display:flex;flex-wrap:wrap;align-items:center;gap:.35em .5em;padding-top:.8em;border-top:.2mm solid var(--rule);font-size:.8em}
+.theme-lab .words .lbl{margin-inline-end:.4em}
+.theme-lab .words span:not(.lbl){border:.2mm solid var(--rule2);padding:.08em .65em;border-radius:1em}
+.theme-lab .s-foot{flex:none;display:flex;justify-content:space-between;gap:1.5em;margin-top:.9em;padding-top:.5em;border-top:.2mm solid var(--rule);font-size:.7em;opacity:.85}
+.theme-lab .s-meta{white-space:nowrap}
+.theme-lab .tbl{width:100%;border-collapse:collapse;font-size:.88em}
+.theme-lab .tbl th{font-size:.72em;letter-spacing:.1em;text-transform:uppercase;text-align:start;font-weight:600;padding:.4em .5em;border-bottom:.35mm solid var(--accent)}
+.theme-lab .tbl td{padding:.55em .5em;border-bottom:.2mm solid var(--rule);vertical-align:top}
+.theme-lab .tbl .c-n{width:2.4em;font-family:var(--nf);font-size:1.15em;color:var(--head)}
+.theme-lab .tbl .fl-h th{padding-top:1.1em;font-size:.8em;color:var(--head);border-bottom:.2mm solid var(--rule2)}
+.theme-lab .tbl .c-notes{opacity:.85}
+.theme-lab .res{table-layout:fixed;font-size:.84em}
+.theme-lab .res .c-n{width:2.2em}
+.theme-lab .res .c-name{width:12em}
+.theme-lab .res .c-t,.theme-lab .res .c-a,.theme-lab .res .c-r{width:4.6em;text-align:center;white-space:nowrap}
+.theme-lab .res td{height:3.1em;padding:.2em .3em;border:.2mm solid var(--rule2)}
+.theme-lab .res th{border:.2mm solid var(--rule2);border-bottom:.35mm solid var(--accent)}
+.theme-lab .res .c-g{height:6.5em;vertical-align:bottom;padding:.3em 0}
+.theme-lab .res .c-g span{display:block;writing-mode:vertical-rl;transform:rotate(180deg);margin:0 auto;max-height:6em;overflow:hidden;font-size:1.1em;letter-spacing:0;text-transform:none;font-weight:500}
+.theme-lab .res .c-s,.theme-lab .res .c-t,.theme-lab .res .c-a,.theme-lab .res .c-r{text-align:center;font-variant-numeric:tabular-nums}
+.theme-lab .res .c-a{font-weight:700;color:var(--head)}
+.theme-lab .res .gt td{font-weight:600;border-top:.35mm solid var(--accent)}
+.theme-lab .mats{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;gap:1.1em}
+.theme-lab .mat{flex:0 1 19em;min-height:0;display:flex;flex-direction:column;padding:.8em 1.2em .6em;border:.25mm dashed var(--rule2);background:var(--mat)}
+.theme-lab .mat header{flex:none;display:flex;justify-content:space-between;gap:1em;font-size:.85em;padding-bottom:.4em;border-bottom:.3mm solid var(--accent)}
+.theme-lab .mat-kind{font-family:var(--hf);color:var(--head);font-size:1.1em}
+.theme-lab .mat-flight{text-align:end;opacity:.85}
+.theme-lab .circles{flex:1 1 auto;min-height:0;display:flex;align-items:center;justify-content:space-evenly;gap:.4em}
+.theme-lab .cw{flex:0 1 auto;width:min(calc(100% / var(--n) - .5em),11em);display:flex;flex-direction:column;align-items:center;gap:.35em;min-width:0}
+.theme-lab .circle{display:block;position:relative;width:100%;aspect-ratio:1;border:.3mm solid var(--head);border-radius:50%}
+.theme-lab .circle b{position:absolute;inset-inline-start:50%;top:.35em;transform:translateX(-50%);font-family:var(--nf);font-size:1.3em;font-weight:500;color:var(--head);opacity:.55}
+.theme-lab .cw em{font-size:.7em;font-style:normal;text-align:center;line-height:1.15;opacity:.85}
+
+.theme-lab{background-image:linear-gradient(rgba(10,138,144,.07) .2mm,transparent .2mm),linear-gradient(90deg,rgba(10,138,144,.07) .2mm,transparent .2mm);background-size:5mm 5mm}
+.theme-lab .s-top{border-bottom:.6mm solid var(--head);padding-bottom:.4em}
+.theme-lab .s-brand{font-size:1.5em;text-transform:uppercase;letter-spacing:.06em;font-weight:600}
+.theme-lab .s-doc{font-family:var(--hf);font-size:.8em;text-transform:uppercase;letter-spacing:.08em}
+.theme-lab .s-title{font-size:1.55em;font-weight:500;letter-spacing:-.01em}
+.theme-lab .s-event{font-family:var(--hf);font-size:.75em}
+.theme-lab .lbl{font-family:var(--hf);font-size:.62em;letter-spacing:.06em}
+.theme-lab .rows{border:.3mm solid var(--head);background:var(--paper)}
+.theme-lab .row{border-top:.3mm solid var(--head);padding:.6em .8em;column-gap:.9em}
+.theme-lab .row:first-child{border-top:0}
+.theme-lab .num{font-weight:500;font-size:2em;border:.3mm solid var(--head);width:1.4em;height:1.4em;display:grid;place-items:center;line-height:1;align-self:start;padding-top:.05em}
+.theme-lab .box i{border-radius:0;border-color:var(--head)}
+.theme-lab .box u{font-family:var(--hf)}
+.theme-lab .words{background:var(--paper);padding:.6em .8em;border:.3mm solid var(--head);border-top:0}
+.theme-lab .words span:not(.lbl){border-radius:0;font-family:var(--hf);font-size:.9em;border-color:var(--head)}
+.theme-lab .tbl th{font-family:var(--hf);color:var(--head)}
+.theme-lab .tbl .c-n{font-family:var(--hf)}
+.theme-lab .res th,.theme-lab .res td{background:var(--paper)}
+.theme-lab .circle{border-width:.4mm;border-color:var(--head)}
+.theme-lab .mat{border:.3mm solid var(--head)}
+.theme-lab .mat-kind{font-size:.95em}
+</style>
+</head>
+<body>
+<article class="sheet sheet-guest theme-lab" style="--w:210mm;--h:297mm;--k:1.0000">
+<header class="s-top"><p class="s-brand" dir="auto">Whisky tasting</p><p class="s-doc">Tasting sheet · Flight 1 of 2</p></header>
+<div class="s-title-row"><div class="s-titles"><h1 class="s-title" dir="auto">Highland and Speyside</h1><p class="s-event" dir="auto">Burns Night Dram Flight · hosted by Callum Reyes</p></div><p class="s-name"><span class="lbl">Taster</span><i></i></p></div>
+<div class="s-body"><ol class="rows"><li class="row"><span class="num">1</span><div class="mid"><p class="who"><b dir="auto">Glen Arran Ten</b><span class="sub" dir="auto">Example Distillery · Highland, Scotland</span></p><div class="score"><span class="lbl">Score, out of 20</span><div class="big-score"><i></i><u>/ 20</u></div></div></div><div class="notes"><span class="lbl">Notes</span><i class="nl"></i></div></li>
+<li class="row"><span class="num">2</span><div class="mid"><p class="who"><b dir="auto">Mossburn 12</b><span class="sub" dir="auto">Mossburn Distillers · Speyside, Scotland</span></p><div class="score"><span class="lbl">Score, out of 20</span><div class="big-score"><i></i><u>/ 20</u></div></div></div><div class="notes"><span class="lbl">Notes</span><i class="nl"></i></div></li>
+<li class="row"><span class="num">3</span><div class="mid"><p class="who"><b dir="auto">Aldercraig Cask Strength</b><span class="sub" dir="auto">Example Distillery · Speyside, Scotland</span></p><div class="score"><span class="lbl">Score, out of 20</span><div class="big-score"><i></i><u>/ 20</u></div></div></div><div class="notes"><span class="lbl">Notes</span><i class="nl"></i></div></li></ol><div class="words"><span class="lbl">Words to borrow</span><span dir="auto">peat</span><span dir="auto">honey</span><span dir="auto">vanilla</span><span dir="auto">sherry</span><span dir="auto">orange peel</span><span dir="auto">brine</span><span dir="auto">oak</span><span dir="auto">smoke</span><span dir="auto">toffee</span><span dir="auto">heather</span></div></div>
+<footer class="s-foot"><span class="s-resp" dir="auto">Please drink responsibly. Sip, spit or share, and never drive after a tasting.</span><span class="s-meta" dir="auto">The Copper Still · Saturday 24 January</span></footer>
+</article>
+<article class="sheet sheet-guest theme-lab" style="--w:210mm;--h:297mm;--k:1.0000">
+<header class="s-top"><p class="s-brand" dir="auto">Whisky tasting</p><p class="s-doc">Tasting sheet · Flight 2 of 2</p></header>
+<div class="s-title-row"><div class="s-titles"><h1 class="s-title" dir="auto">Islay and islands</h1><p class="s-event" dir="auto">Burns Night Dram Flight · hosted by Callum Reyes</p></div><p class="s-name"><span class="lbl">Taster</span><i></i></p></div>
+<div class="s-body"><ol class="rows"><li class="row"><span class="num">4</span><div class="mid"><p class="who"><b dir="auto">Black Skerry</b><span class="sub" dir="auto">Example Islay Distillers · Islay, Scotland</span></p><div class="score"><span class="lbl">Score, out of 20</span><div class="big-score"><i></i><u>/ 20</u></div></div></div><div class="notes"><span class="lbl">Notes</span><i class="nl"></i></div></li>
+<li class="row"><span class="num">5</span><div class="mid"><p class="who"><b dir="auto">Harbour Light 8</b><span class="sub" dir="auto">Example Island Distillery · Orkney, Scotland</span></p><div class="score"><span class="lbl">Score, out of 20</span><div class="big-score"><i></i><u>/ 20</u></div></div></div><div class="notes"><span class="lbl">Notes</span><i class="nl"></i></div></li></ol><div class="words"><span class="lbl">Words to borrow</span><span dir="auto">peat</span><span dir="auto">honey</span><span dir="auto">vanilla</span><span dir="auto">sherry</span><span dir="auto">orange peel</span><span dir="auto">brine</span><span dir="auto">oak</span><span dir="auto">smoke</span><span dir="auto">toffee</span><span dir="auto">heather</span></div></div>
+<footer class="s-foot"><span class="s-resp" dir="auto">Please drink responsibly. Sip, spit or share, and never drive after a tasting.</span><span class="s-meta" dir="auto">The Copper Still · Saturday 24 January</span></footer>
+</article>
+<article class="sheet sheet-host theme-lab" style="--w:210mm;--h:297mm;--k:1.0000">
+<header class="s-top"><p class="s-brand" dir="auto">For the host</p><p class="s-doc">Host sheet · Reveal</p></header>
+<div class="s-title-row"><div class="s-titles"><h1 class="s-title" dir="auto">The reveal</h1><p class="s-event" dir="auto">Burns Night Dram Flight · hosted by Callum Reyes</p></div><p class="s-intro">Names are printed on the guest sheets. Use this page for your own notes.</p></div>
+<div class="s-body"><table class="tbl"><thead><tr><th class="c-n">#</th><th>Item</th><th>Producer</th><th>Origin</th><th>Host notes</th></tr></thead><tbody><tr class="fl-h"><th colspan="5" dir="auto">Flight 1 · Highland and Speyside</th></tr><tr><td class="c-n">1</td><td><b dir="auto">Glen Arran Ten</b></td><td><span dir="auto">Example Distillery</span></td><td><span dir="auto">Highland, Scotland</span></td><td class="c-notes"><span dir="auto">Ex-bourbon. Honey and pear.</span></td></tr><tr><td class="c-n">2</td><td><b dir="auto">Mossburn 12</b></td><td><span dir="auto">Mossburn Distillers</span></td><td><span dir="auto">Speyside, Scotland</span></td><td class="c-notes"><span dir="auto">Sherry cask. Raisin and spice.</span></td></tr><tr><td class="c-n">3</td><td><b dir="auto">Aldercraig Cask Strength</b></td><td><span dir="auto">Example Distillery</span></td><td><span dir="auto">Speyside, Scotland</span></td><td class="c-notes"><span dir="auto">58 percent. Add water drop by drop.</span></td></tr><tr class="fl-h"><th colspan="5" dir="auto">Flight 2 · Islay and islands</th></tr><tr><td class="c-n">4</td><td><b dir="auto">Black Skerry</b></td><td><span dir="auto">Example Islay Distillers</span></td><td><span dir="auto">Islay, Scotland</span></td><td class="c-notes"><span dir="auto">Heavily peated. Brine and bonfire.</span></td></tr><tr><td class="c-n">5</td><td><b dir="auto">Harbour Light 8</b></td><td><span dir="auto">Example Island Distillery</span></td><td><span dir="auto">Orkney, Scotland</span></td><td class="c-notes"><span dir="auto">Heather smoke and honey.</span></td></tr></tbody></table></div>
+<footer class="s-foot"><span class="s-resp" dir="auto">Please drink responsibly. Sip, spit or share, and never drive after a tasting.</span><span class="s-meta" dir="auto">The Copper Still · Saturday 24 January</span></footer>
+</article>
+<article class="sheet sheet-mats theme-lab" style="--w:210mm;--h:297mm;--k:1.0000">
+<header class="s-top"><p class="s-brand" dir="auto">Whisky tasting</p><p class="s-doc">Place mats · Cut along the lines</p></header>
+<div class="s-title-row"><div class="s-titles"><h1 class="s-title" dir="auto">Place mats</h1><p class="s-event" dir="auto">Burns Night Dram Flight · hosted by Callum Reyes</p></div></div>
+<div class="s-body"><div class="mats"><section class="mat" style="--n:3"><header><span class="mat-kind" dir="auto">Burns Night Dram Flight</span><span class="mat-flight" dir="auto">Flight 1 · Highland and Speyside</span></header><div class="circles"><div class="cw"><span class="circle"><b>1</b></span><em dir="auto">Glen Arran Ten</em></div><div class="cw"><span class="circle"><b>2</b></span><em dir="auto">Mossburn 12</em></div><div class="cw"><span class="circle"><b>3</b></span><em dir="auto">Aldercraig Cask Strength</em></div></div></section><section class="mat" style="--n:2"><header><span class="mat-kind" dir="auto">Burns Night Dram Flight</span><span class="mat-flight" dir="auto">Flight 2 · Islay and islands</span></header><div class="circles"><div class="cw"><span class="circle"><b>4</b></span><em dir="auto">Black Skerry</em></div><div class="cw"><span class="circle"><b>5</b></span><em dir="auto">Harbour Light 8</em></div></div></section></div></div>
+<footer class="s-foot"><span class="s-resp" dir="auto">Please drink responsibly. Sip, spit or share, and never drive after a tasting.</span><span class="s-meta" dir="auto">The Copper Still · Saturday 24 January</span></footer>
+</article>
+<article class="sheet sheet-results theme-lab" style="--w:210mm;--h:297mm;--k:1.0000">
+<header class="s-top"><p class="s-brand" dir="auto">Whisky tasting</p><p class="s-doc">Results grid</p></header>
+<div class="s-title-row"><div class="s-titles"><h1 class="s-title" dir="auto">Results</h1><p class="s-event" dir="auto">Burns Night Dram Flight · hosted by Callum Reyes</p></div><p class="s-intro">Scores out of 20. Total adds the column; average divides by the tasters who scored.</p></div>
+<div class="s-body"><table class="tbl res"><thead><tr><th class="c-n">#</th><th class="c-name">Item</th><th class="c-g"></th><th class="c-g"></th><th class="c-g"></th><th class="c-g"></th><th class="c-g"></th><th class="c-g"></th><th class="c-g"></th><th class="c-g"></th><th class="c-t">Total</th><th class="c-a">Avg</th><th class="c-r">Rank</th></tr></thead><tbody><tr><td class="c-n">1</td><td class="c-name"><span dir="auto">Glen Arran Ten</span></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-t"></td><td class="c-a"></td><td class="c-r"></td></tr><tr><td class="c-n">2</td><td class="c-name"><span dir="auto">Mossburn 12</span></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-t"></td><td class="c-a"></td><td class="c-r"></td></tr><tr><td class="c-n">3</td><td class="c-name"><span dir="auto">Aldercraig Cask Strength</span></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-t"></td><td class="c-a"></td><td class="c-r"></td></tr><tr><td class="c-n">4</td><td class="c-name"><span dir="auto">Black Skerry</span></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-t"></td><td class="c-a"></td><td class="c-r"></td></tr><tr><td class="c-n">5</td><td class="c-name"><span dir="auto">Harbour Light 8</span></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-t"></td><td class="c-a"></td><td class="c-r"></td></tr><tr class="gt"><td class="c-n"></td><td class="c-name">Taster total</td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td class="c-s"></td><td></td><td></td><td></td></tr></tbody></table></div>
+<footer class="s-foot"><span class="s-resp" dir="auto">Please drink responsibly. Sip, spit or share, and never drive after a tasting.</span><span class="s-meta" dir="auto">The Copper Still · Saturday 24 January</span></footer>
+</article>
+<script>(function(){function fit(){var bad=0;document.querySelectorAll('.sheet').forEach(function(c){var b=c.querySelector('.s-body');var s=1;c.style.setProperty('--scale','1');while(b&&b.scrollHeight>b.clientHeight+1&&s>0.56){s=Math.round((s-0.03)*100)/100;c.style.setProperty('--scale',String(s));}c.setAttribute('data-scale',String(s));if(b&&b.scrollHeight>b.clientHeight+1)bad++;});document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

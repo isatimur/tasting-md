@@ -1,0 +1,39 @@
+{
+  "event": "Saturday Cupping Table",
+  "host": "Ines Calloway",
+  "date": "Saturday 7 February",
+  "venue": "Tin Kettle Roasters",
+  "kind": "coffee",
+  "scale": 100,
+  "blind": true,
+  "words": ["jasmine", "stone fruit", "cocoa", "caramel", "citrus", "tea-like", "nutty", "floral", "honey", "smoky"],
+  "flights": [
+    {
+      "name": "Washed lots",
+      "items": [
+        { "name": "Hill Station, Kenya", "producer": "Example Coffee Collective", "origin": "Nyeri, Kenya", "notes": "Bright and blackcurrant. Roast date 3 Feb." },
+        { "name": "Cloudstep, Colombia", "producer": "Cooperativa Alta Niebla", "origin": "Huila, Colombia", "notes": "Sweet, clean, caramel." },
+        { "name": "River Bend, Ethiopia", "producer": "Example Washing Station", "origin": "Yirgacheffe, Ethiopia", "notes": "Floral, tea-like." },
+        { "name": "Stonepath, Guatemala", "producer": "Finca Piedra Alta", "origin": "Huehuetenango, Guatemala", "notes": "Cocoa and orange." }
+      ]
+    },
+    {
+      "name": "Naturals and honeys",
+      "items": [
+        { "name": "Red Mill, Costa Rica", "producer": "Example Micro Mill", "origin": "Tarrazú, Costa Rica", "notes": "Honey process. Syrupy." },
+        { "name": "Sunbaked, Brazil", "producer": "Fazenda Pedra Clara", "origin": "Minas Gerais, Brazil", "notes": "Natural. Nutty and low acid." },
+        { "name": "Lakeside, Rwanda", "producer": "Example Cooperative", "origin": "Lake Kivu, Rwanda", "notes": "Natural. Red fruit." }
+      ]
+    },
+    {
+      "name": "The wildcard",
+      "items": [
+        { "name": "Island Roast, Indonesia", "producer": "Example Roastery", "origin": "Sumatra, Indonesia", "notes": "Wet-hulled. Earthy and heavy." },
+        { "name": "Decaf Sugarcane, Colombia", "producer": "Cooperativa Alta Niebla", "origin": "Huila, Colombia", "notes": "The decaf. Do not tell anyone." }
+      ]
+    }
+  ],
+  "theme": "lab",
+  "paper": "a4",
+  "lang": "en"
+}

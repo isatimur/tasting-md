@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tasting · Tasting sheets and score cards to print</title>
+<meta name="description" content="Give your agent the line-up, get tasting sheets and score cards to print. An open-source agent skill and zero-dependency Node CLI.">
+<link rel="canonical" href="https://isatimur.github.io/tasting-md/">
+<meta name="theme-color" content="#4a0f1c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tasting">
+<meta property="og:description" content="Give your agent the line-up, get tasting sheets and score cards to print.">
+<meta property="og:url" content="https://isatimur.github.io/tasting-md/">
+<meta property="og:image" content="https://isatimur.github.io/tasting-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Tasting: a guest sheet and place mats on a claret tablecloth">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500;1,600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="Tasting home">tasting</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="https://github.com/isatimur/tasting-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1>tasting</h1>
+        <p class="lede">Give your agent the line-up, get tasting sheets and score cards to print.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Get started &rarr;</a>
+          <a class="btn btn-quiet" href="https://github.com/isatimur/tasting-md">Read the source</a>
+        </div>
+        <p class="one-liner"><code>npx github:isatimur/tasting-md</code></p>
+      </div>
+      <div class="hero-art">
+        <span class="paper p-sheet-back" aria-hidden="true"><img src="shots/claret.jpg" width="1588" height="2246" alt=""></span>
+        <a class="paper p-sheet" href="examples/claret-evening-claret.html"><img src="shots/claret.jpg" width="1588" height="2246" alt="A guest tasting sheet in the claret theme: three numbered wines with score boxes, note lines and aroma words"></a>
+        <a class="paper p-mats" href="examples/claret-evening-claret.html"><img src="shots/claret-mats.jpg" width="1588" height="2246" alt="Place mats in the claret theme: a numbered circle for each glass in two flights"></a>
+        <a class="paper p-results" href="examples/claret-evening-claret.html"><img src="shots/claret-results.jpg" width="1588" height="2246" alt="The results grid: scores per taster with totals, averages and ranks"></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="pitch band" aria-label="What it is">
+    <div class="wrap">
+      <p>One line-up in. Guest sheets, a host reveal, place mats and a results grid out.</p>
+      <span class="rule" aria-hidden="true"></span>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 id="how-title">How it works</h2>
+      <blockquote class="ask">&ldquo;Plan a blind tasting for six friends on Friday: two flights of three reds, scored out of five. Hide the names.&rdquo;</blockquote>
+      <ol class="steps">
+        <li><b>Tell your agent</b>It asks for what is missing: the bottles, the flights and the scale. It never invents a producer.</li>
+        <li><b>It writes the file</b>A small JSON file, checked against a schema. Blind mode hides names on guest sheets and mats.</li>
+        <li><b>You print</b>One HTML file: a sheet for each flight, the host reveal, mats and a results grid that adds up the scores.</li>
+      </ol>
+      <ul class="kinds" aria-label="Kinds of tasting">
+        <li>wine</li><li>coffee</li><li>tea</li><li>beer</li><li>cheese</li><li>chocolate</li><li>whisky</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="sheets" class="band" aria-labelledby="sheets-title">
+    <div class="wrap">
+      <h2 id="sheets-title">Four kinds of page</h2>
+      <p class="section-lede">Every image on this page is real output from the engine, shot from the example below.</p>
+      <div class="sheets">
+        <figure><img src="shots/claret.jpg" width="1588" height="2246" loading="lazy" alt="Guest sheet: three wines, each with score boxes and note lines"><figcaption><b>Guest sheet</b>One per flight. Score boxes, note lines and words to borrow.</figcaption></figure>
+        <figure><img src="shots/claret-host.jpg" width="1588" height="2246" loading="lazy" alt="Host sheet: every wine with its producer, origin and host notes"><figcaption><b>Host sheet</b>The reveal, with your own notes for each item.</figcaption></figure>
+        <figure><img src="shots/claret-results.jpg" width="1588" height="2246" loading="lazy" alt="Results grid with a column for each taster, plus total, average and rank"><figcaption><b>Results grid</b>Totals, averages and ranks, worked out for you.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="themes" aria-labelledby="themes-title">
+    <div class="wrap">
+      <h2 id="themes-title">Five themes</h2>
+      <p class="section-lede">Each one has its own type, paper and layout. Open one to see all its pages.</p>
+      <div class="themes">
+        <figure><a href="examples/claret-evening-claret.html"><img src="shots/claret.jpg" width="1588" height="2246" loading="lazy" alt="Claret theme: cream card stock, italic serif headings and a gold hairline"></a><figcaption><b>claret</b>Cream stock, gold hairline.</figcaption></figure>
+        <figure><a href="examples/claret-evening-brasserie.html"><img src="shots/brasserie.jpg" width="1588" height="2246" loading="lazy" alt="Brasserie theme: ivory paper, a centred header in spaced capitals and a brass frame"></a><figcaption><b>brasserie</b>Art-deco menu card.</figcaption></figure>
+        <figure><a href="examples/claret-evening-field.html"><img src="shots/field.jpg" width="1588" height="2246" loading="lazy" alt="Field theme: kraft paper, green headings and rows set as soft cards with round score dots"></a><figcaption><b>field</b>Kraft paper, moss green.</figcaption></figure>
+        <figure><a href="examples/claret-evening-lab.html"><img src="shots/lab.jpg" width="1588" height="2246" loading="lazy" alt="Lab theme: white sheet with a teal grid, monospaced labels and ruled score cells"></a><figcaption><b>lab</b>A sensory-lab score form.</figcaption></figure>
+        <figure><a href="examples/claret-evening-pop.html"><img src="shots/pop.jpg" width="1588" height="2246" loading="lazy" alt="Pop theme: lilac paper, thick outlines and lime number discs"></a><figcaption><b>pop</b>A loud party scorecard.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="install" class="band" aria-labelledby="install-title">
+    <div class="wrap">
+      <h2 id="install-title">Install</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/tasting-md
+/plugin install tasting-md@tasting-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/tasting-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/tasting-md render tasting.json --out tasting.html</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install. Wine, beer and whisky sheets carry a line on drinking responsibly.</p>
+    </div>
+  </section>
+
+  <section id="examples" aria-labelledby="examples-title">
+    <div class="wrap">
+      <h2 id="examples-title">Examples</h2>
+      <p class="section-lede">Five invented line-ups. Open the pages, then print or save them as PDF.</p>
+      <ul class="examples">
+        <li><b>Autumn Claret Evening</b><span>Wine, blind, scored out of 5, with results.</span><a href="examples/claret-evening-claret.html">claret</a><a href="examples/claret-evening-pop.html">pop</a></li>
+        <li><b>Saturday Cupping Table</b><span>Coffee, blind, scored out of 100.</span><a href="examples/cupping-table-lab.html">lab</a><a href="examples/cupping-table-claret.html">claret</a></li>
+        <li><b>Quiet Hour at the Teahouse</b><span>Tea, alcohol-free, scored out of 10.</span><a href="examples/teahouse-flight-field.html">field</a><a href="examples/teahouse-flight-brasserie.html">brasserie</a></li>
+        <li><b>Burns Night Dram Flight</b><span>Whisky, scored out of 20.</span><a href="examples/whisky-nosing-brasserie.html">brasserie</a><a href="examples/whisky-nosing-lab.html">lab</a></li>
+        <li><b>Cocoa Club (Arabic)</b><span>Chocolate, alcohol-free, right to left.</span><a href="examples/cocoa-club-pop.html">pop</a><a href="examples/cocoa-club-field.html">field</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark">tasting</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/tasting-md">Source on GitHub</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>
